@@ -1,0 +1,18 @@
+# Personal logs & generated archive (stay local)
+data/
+DSA_Master_Log.pdf
+DSA_Logs.md
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+
+# OS / Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
